@@ -1,4 +1,4 @@
-package com.example.edgedetectionviewer
+package com.example.edgedetector
 
 import org.junit.Test
 

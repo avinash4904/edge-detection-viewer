@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.edgedetectionviewer"
+    namespace = "com.example.edgedetector"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.example.edgedetectionviewer"
+        applicationId = "com.example.edgedetector"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
