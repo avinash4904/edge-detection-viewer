@@ -1,0 +1,25 @@
+{
+  "name": "edge-detection-viewer",
+  "version": "1.0.0",
+  "description": "Web viewer for Android OpenCV edge detection processing",
+  "main": "dist/app.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "serve": "python -m http.server 8000",
+    "dev": "npm run build && npm run serve"
+  },
+  "keywords": [
+    "opencv",
+    "edge-detection",
+    "typescript",
+    "webgl",
+    "computer-vision"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {}
+}
