@@ -49,6 +49,7 @@ set(OpenCV_DIR C:/Users/ashut/Downloads/opencv-4.11.0-android-sdk/sdk/native/jni
 # Find OpenCV package
 find_package(OpenCV REQUIRED)
 
+
 # Include OpenCV headers
 include_directories(${OpenCV_INCLUDE_DIRS})
 

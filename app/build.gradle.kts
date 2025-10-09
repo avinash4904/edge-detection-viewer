@@ -5,6 +5,7 @@ plugins {
 
 android {
     namespace = "com.example.edgedetector"
+
     compileSdk = 36
 
     defaultConfig {

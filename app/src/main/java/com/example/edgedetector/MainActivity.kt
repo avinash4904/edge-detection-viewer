@@ -1,45 +1,14 @@
-//package com.example.edgedetector
-//
-//import androidx.appcompat.app.AppCompatActivity
-//import android.os.Bundle
-//import android.widget.TextView
-//import com.example.edgedetector.databinding.ActivityMainBinding
-//
-//class MainActivity : AppCompatActivity() {
-//
-//    private lateinit var binding: ActivityMainBinding
-//
-//    override fun onCreate(savedInstanceState: Bundle?) {
-//        super.onCreate(savedInstanceState)
-//
-//        binding = ActivityMainBinding.inflate(layoutInflater)
-//        setContentView(binding.root)
-//
-//        // Example of a call to a native method
-//        binding.sampleText.text = stringFromJNI()
-//    }
-//
-//    /**
-//     * A native method that is implemented by the 'edgedetectionviewer' native library,
-//     * which is packaged with this application.
-//     */
-//    external fun stringFromJNI(): String
-//
-//    companion object {
-//        // Used to load the 'edgedetectionviewer' library on application startup.
-//        init {
-//            System.loadLibrary("edgedetectionviewer")
-//        }
-//    }
-//}
 package com.example.edgedetector
 
 import android.Manifest
 import android.content.pm.PackageManager
 import android.graphics.SurfaceTexture
+import android.os.Bundle
 import android.view.TextureView
 import android.widget.Button
+import android.widget.TextView
 import android.widget.Toast
+import androidx.appcompat.app.AppCompatActivity
 import androidx.core.app.ActivityCompat
 import androidx.core.content.ContextCompat
 
